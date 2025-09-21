@@ -1,0 +1,51 @@
+# secretos / dotenv
+.env
+*.env
+*.secret
+*.key
+*.pem
+*.p12
+
+# credenciales google
+*credentials*.json
+client_secret*.json
+my_credentials*.json
+my_credentials*.txt
+token*.json
+token*.txt
+*service*.json
+*account*.json
+*.bq
+*.gsheet
+sa.json
+
+# datos locales
+inputs/
+downloads/
+outputs/
+logs/
+
+# SO / IDE
+.DS_Store
+.vscode/
+.idea/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+*.egg-info/
+dist/
+build/
+.coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.cache/
+
+# otros temporales
+*.log
+*.tmp
+*.bak
